@@ -114,7 +114,15 @@ Install examples: `cargo install nq-hash`, `cargo install nq-doctor`, or `cargo 
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/r-nexus-q-vault.svg"><img src="assets/light/r-nexus-q-vault.svg" alt="NEXUS-Q Vault v0.1.0 · Desktop encrypted file and folder vault" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/h-apps.svg"><img src="assets/light/h-apps.svg" alt="NEXUS-Q Apps · Desktop applications" width="100%"></picture>
+
+</div>
+
+Local-first desktop applications built on the NEXUS-Q core. Each app is independent, with its own storage, keys and release cycle, and this collection will keep growing as new NEXUS-Q apps ship.
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/r-nexus-q-vault.svg"><img src="assets/light/r-nexus-q-vault.svg" alt="NEXUS-Q Vault v0.2.0 · Desktop encrypted file and folder vault" width="100%"></picture>
 
 </div>
 
@@ -122,11 +130,28 @@ A cross-platform desktop application for encrypting and decrypting individual fi
 
 `Rust` `Tauri 2` `HTML` `CSS` `JavaScript` `Linux` `Windows` `macOS`
 
-- **Status:** v0.1.0 · early access
+- **Status:** v0.2.0 · early access
 - **Platforms:** Windows (EXE/MSI), macOS (DMG), Linux (DEB/AppImage)
 - **Downloads:** [Latest release and installers](https://github.com/lecodev-26/nexus-q-vault/releases/latest)
 - **Website:** [NEXUS-Q Vault app page](https://nexus-q.link/apps/vault)
 - **Repository:** [nexus-q-vault](https://github.com/lecodev-26/nexus-q-vault)
+
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/r-nexus-q-sign.svg"><img src="assets/light/r-nexus-q-sign.svg" alt="NEXUS-Q Sign v0.1.0 · Post-quantum document signing" width="100%"></picture>
+
+</div>
+
+A cross-platform desktop application for creating and verifying detached document signatures with post-quantum **ML-DSA-65**, built with **Rust, Tauri 2, Svelte 5 and TypeScript**. The original document is never modified: each signature is stored in a separate `.nqsig` sidecar file. Early access: the application has not undergone an independent security audit.
+
+`Rust` `Tauri 2` `Svelte 5` `TypeScript` `ML-DSA-65` `Linux` `Windows` `macOS`
+
+- **Status:** v0.1.0 · early access
+- **Platforms:** Windows (EXE/MSI), macOS (DMG), Linux (DEB/AppImage)
+- **Downloads:** [Latest release and installers](https://github.com/lecodev-26/nexus-q-sign/releases/latest)
+- **Website:** [NEXUS-Q Sign app page](https://nexus-q.link/apps/sign)
+- **Repository:** [nexus-q-sign](https://github.com/lecodev-26/nexus-q-sign)
 
 
 <div align="center">
