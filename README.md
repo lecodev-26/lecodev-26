@@ -7,9 +7,9 @@
 # Founder & Creator of NEXUS-Q
 
 **Your server. Your keys. Your data.**<br>
-I build **NEXUS-Q**, an open-source post-quantum cryptography ecosystem in Rust — encryption, signatures, keys and identities you can self-host and audit, without a maths degree and without fighting C or Assembly.
+I build **NEXUS-Q**, an open-source post-quantum cryptography ecosystem in Rust — encryption, signatures, keys and identities you can self-host and audit, with a clear Rust API over carefully integrated cryptographic implementations.
 
-`cargo install nexusq-cli` · [nexus-q.link](https://nexus-q.link) · [Ko-fi](https://ko-fi.com/nexusq)
+`cargo install nexusq-cli` · [nexus-q.link](https://nexus-q.link)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/marquee.svg"><img src="assets/light/marquee.svg" alt="Go · Rust · Python · TypeScript · PostgreSQL · Redis · Kubernetes · Docker · MCP · Linux · Termux" width="100%"></picture>
 
