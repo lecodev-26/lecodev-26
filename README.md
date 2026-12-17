@@ -86,7 +86,7 @@ Create and verify detached document signatures with **ML-DSA-65** (Rust, Tauri 2
 
 ## 🧪 Try it in the browser
 
-> **[🧪 NEXUS-Q Playground — try it live](https://nexus-q.link/playground).** An interactive in-browser demo of the engine: seal and open messages with Sealed v1, sign and verify with ML-DSA-65, and tamper with the bytes to watch the cryptography reject them — all locally in your browser, powered by [`@nexusq/wasm`](https://www.npmjs.com/package/@nexusq/wasm). Experimental demo; don't enter real secrets.
+> **[🧪 NEXUS-Q Playground — try it live](https://nexus-q.link/playground).** An interactive in-browser demo of the engine: seal and open messages with Sealed v1, sign and verify with ML-DSA-65, and tamper with the bytes to watch the cryptography reject them — all locally in your browser, powered by the NEXUS-Q WebAssembly engine (also distributed as [`@nexusq/wasm`](https://www.npmjs.com/package/@nexusq/wasm)). Experimental demo; don't enter real secrets.
 
 ## 🛠️ Technologies & capabilities
 
