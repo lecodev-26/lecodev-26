@@ -9,7 +9,7 @@
 **Your server. Your keys. Your data.**<br>
 I build **NEXUS-Q**, an open-source post-quantum cryptography ecosystem in Rust — encryption, signatures, keys and identities you can self-host and audit, with a clear Rust API over carefully integrated cryptographic implementations.
 
-`cargo install nexusq-cli` · [nexus-q.link](https://nexus-q.link)
+`cargo install nexusq-cli` · [nexus-q.link](https://nexus-q.link) · [🧪 NEXUS-Q Playground](https://nexus-q.link/playground)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/marquee.svg"><img src="assets/light/marquee.svg" alt="Go · Rust · Python · TypeScript · PostgreSQL · Redis · Kubernetes · Docker · MCP · Linux · Termux" width="100%"></picture>
 
@@ -86,7 +86,7 @@ Create and verify detached document signatures with **ML-DSA-65** (Rust, Tauri 2
 
 ## 🧪 Try it in the browser
 
-> **NEXUS-Q Playground — coming soon.** An interactive in-browser demo of the engine is planned; it doesn't exist yet, so there's no link to fake. Meanwhile, [`@nexusq/wasm`](https://www.npmjs.com/package/@nexusq/wasm) already runs Sealed v1 and ML-DSA-65 in real browsers today.
+> **[🧪 NEXUS-Q Playground — try it live](https://nexus-q.link/playground).** An interactive in-browser demo of the engine: seal and open messages with Sealed v1, sign and verify with ML-DSA-65, and tamper with the bytes to watch the cryptography reject them — all locally in your browser, powered by [`@nexusq/wasm`](https://www.npmjs.com/package/@nexusq/wasm). Experimental demo; don't enter real secrets.
 
 ## 🛠️ Technologies & capabilities
 
