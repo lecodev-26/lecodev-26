@@ -100,7 +100,7 @@ Keep your credentials in an encrypted vault that never leaves your device — **
 
 </div>
 
-Encrypt files into `.nqshare` containers (**Argon2id + XChaCha20-Poly1305**, SHA-256 integrity) and send them directly over your trusted LAN — no server storing your content in the clear. Honest limits: no internet P2P or temporary links yet, the LAN sender is not cryptographically authenticated, and files are capped at 512 MiB. Windows (EXE/MSI), macOS (DMG), Linux (DEB/AppImage). [Downloads](https://github.com/lecodev-26/nexus-q-share/releases/latest)
+Encrypt files into `.nqshare` containers (**Argon2id + XChaCha20-Poly1305**, SHA-256 integrity) and send them directly over your trusted LAN — no server storing your content in the clear. Honest limits: no internet P2P or temporary links yet, the LAN sender is not cryptographically authenticated, and files are capped at 512 MiB. Windows (EXE/MSI), macOS (DMG), Linux (DEB/AppImage). [Downloads](https://github.com/lecodev-26/nexus-q-share/releases/latest) · [App page](https://nexus-q.link/apps/share)
 
 ## 🧪 Try it in the browser
 
