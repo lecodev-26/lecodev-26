@@ -49,6 +49,8 @@ Quantum computers will break today's public-key cryptography, and data captured 
 | **NEXUS-Q Tools** | 25 independent Rust CLI utilities around the core — install only what you need | [Repo](https://github.com/lecodev-26/nexus-qtools) · [Catalogue](https://nexus-q.link/apps/tools) |
 | **NEXUS-Q Vault** | Desktop app (Rust + Tauri 2) to encrypt files and folders, local-first, v0.2.0 early access | [Repo](https://github.com/lecodev-26/nexus-q-vault) · [Downloads](https://github.com/lecodev-26/nexus-q-vault/releases/latest) |
 | **NEXUS-Q Sign** | Desktop app for detached ML-DSA-65 document signatures (`.nqsig` sidecars), v0.1.0 early access | [Repo](https://github.com/lecodev-26/nexus-q-sign) · [Downloads](https://github.com/lecodev-26/nexus-q-sign/releases/latest) |
+| **NEXUS-Q Password** | Local-first desktop password manager (Argon2id + XChaCha20-Poly1305), no cloud account, v0.1.0 early access | [Repo](https://github.com/lecodev-26/nexus-q-password) · [Downloads](https://github.com/lecodev-26/nexus-q-password/releases/latest) |
+| **NEXUS-Q Share** | Desktop app to encrypt files (`.nqshare`) and send them over your trusted LAN, v0.1.0 early access | [Repo](https://github.com/lecodev-26/nexus-q-share) · [Downloads](https://github.com/lecodev-26/nexus-q-share/releases/latest) |
 | **NEXUS-Q Web** | `@nexusq/wasm@0.1.0` on npm — Sealed v1 (X-Wing + HKDF-SHA256 + AES-256-GCM) and ML-DSA-65 in the browser, experimental | [npm](https://www.npmjs.com/package/@nexusq/wasm) |
 | **SDKs & integrations** | C ABI / C++ native interop; Python, Go, Java, Kotlin, PHP, Ruby, TypeScript, .NET, Swift and Dart bindings in maintenance mode | [Repo](https://github.com/lecodev-26/nexus-q) |
 
@@ -66,7 +68,7 @@ Quantum computers will break today's public-key cryptography, and data captured 
 
 </div>
 
-Local-first desktop apps on the NEXUS-Q core — each independent, with its own storage, keys and release cycle. Early access; neither has had an independent security audit.
+Local-first desktop apps on the NEXUS-Q core — each independent, with its own storage, keys and release cycle. Early access; none of them has had an independent security audit.
 
 <div align="center">
 
@@ -83,6 +85,22 @@ Encrypt and decrypt files and folders with **Rust, Tauri 2 and the NEXUS-Q core*
 </div>
 
 Create and verify detached document signatures with **ML-DSA-65** (Rust, Tauri 2, Svelte 5, TypeScript). The original document is never modified — the signature lives in a `.nqsig` sidecar. [Downloads](https://github.com/lecodev-26/nexus-q-sign/releases/latest) · [App page](https://nexus-q.link/apps/sign)
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/r-nexus-q-password.svg"><img src="assets/light/r-nexus-q-password.svg" alt="NEXUS-Q Password v0.1.0 · Local-first password manager" width="100%"></picture>
+
+</div>
+
+Keep your credentials in an encrypted vault that never leaves your device — **Argon2id + XChaCha20-Poly1305**, no account and no cloud: strong password generator, categories, tags, favorites, auto-lock and independently encrypted backups. Your master password cannot be recovered. Windows (EXE/MSI), macOS (DMG), Linux (DEB/AppImage). [Downloads](https://github.com/lecodev-26/nexus-q-password/releases/latest) · [App page](https://nexus-q.link/apps/password)
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/r-nexus-q-share.svg"><img src="assets/light/r-nexus-q-share.svg" alt="NEXUS-Q Share v0.1.0 · Encrypted file sharing over your LAN" width="100%"></picture>
+
+</div>
+
+Encrypt files into `.nqshare` containers (**Argon2id + XChaCha20-Poly1305**, SHA-256 integrity) and send them directly over your trusted LAN — no server storing your content in the clear. Honest limits: no internet P2P or temporary links yet, the LAN sender is not cryptographically authenticated, and files are capped at 512 MiB. Windows (EXE/MSI), macOS (DMG), Linux (DEB/AppImage). [Downloads](https://github.com/lecodev-26/nexus-q-share/releases/latest)
 
 ## 🧪 Try it in the browser
 
